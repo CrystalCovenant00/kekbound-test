@@ -1,0 +1,131 @@
+{
+  "id": "hatch",
+  "name": "Pepin",
+  "units": "concept px (= part px x scale); origin = ground under body centre; +y down",
+  "artScale": 0.11639,
+  "partScale": 1.17,
+  "parts": {
+    "body": "body.png",
+    "launcher": "launcher.png",
+    "hub": "hub.png",
+    "rider_front": "rider_front.png",
+    "leg_back": "leg_back.png",
+    "leg_front": "leg_front.png",
+    "blink": "blink.png"
+  },
+  "partScaleOverrides": {},
+  "body": {
+    "pivot": [
+      485.5,
+      256.5
+    ],
+    "at": [
+      0.0,
+      -298.9
+    ]
+  },
+  "hub": {
+    "pivot": [
+      51.0,
+      51.0
+    ],
+    "at": [
+      -70.0,
+      -535.9
+    ],
+    "scale": 1
+  },
+  "launcher": {
+    "pivot": [
+      5.3,
+      108.5
+    ],
+    "mount": [
+      -113.9,
+      -553.7
+    ],
+    "aimBase": 26,
+    "axisDeg": 1.07,
+    "muzzle": [
+      288.09999999999997,
+      -5.400000000000006
+    ],
+    "visualMin": 20,
+    "visualMax": 85,
+    "aimMin": 20,
+    "aimMax": 85,
+    "artMax": 65,
+    "reach": 340.1
+  },
+  "seed": null,
+  "legs": [
+    {
+      "img": "leg_back",
+      "pivot": [
+        193.5,
+        76.2
+      ],
+      "ph": 0,
+      "at": [
+        -381.4,
+        -208.0
+      ],
+      "front": true
+    },
+    {
+      "img": "leg_front",
+      "pivot": [
+        159.5,
+        72.0
+      ],
+      "ph": 3.1416,
+      "at": [
+        178.5,
+        -196.6
+      ],
+      "front": true
+    }
+  ],
+  "farLegs": null,
+  "rider": {
+    "seat": [
+      -276.7,
+      -427.6
+    ],
+    "height": 582.2,
+    "front": {
+      "pivot": [
+        275.0,
+        111.0
+      ],
+      "at": [
+        -178.5,
+        -449.0
+      ]
+    },
+    "clipY": -426.8
+  },
+  "blink": {
+    "pivot": [
+      123.5,
+      50.0
+    ],
+    "at": [
+      380.0,
+      -501
+    ],
+    "every": 3.6,
+    "dur": 0.14
+  },
+  "extras": [],
+  "drawOrder": [
+    "farLegs",
+    "legs",
+    "launcher",
+    "body",
+    "seedGlow",
+    "rider (waist-up)",
+    "riderFront",
+    "hub"
+  ]
+}
