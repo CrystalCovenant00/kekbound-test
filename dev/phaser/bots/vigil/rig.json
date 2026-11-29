@@ -1,0 +1,135 @@
+{
+  "id": "vigil",
+  "name": "Vigil",
+  "units": "concept px (= part px x scale); origin = ground under body centre; +y down",
+  "artScale": 0.12608,
+  "partScale": 1.07,
+  "parts": {
+    "body": "body.png",
+    "launcher": "launcher.png",
+    "hub": "hub.png",
+    "rider_front": "rider_front.png",
+    "wheel_back": "wheel_back.png",
+    "wheel_front": "wheel_front.png",
+    "key": "key.png"
+  },
+  "partScaleOverrides": {},
+  "body": {
+    "pivot": [
+      331.0,
+      284.0
+    ],
+    "at": [
+      0.0,
+      -492.1
+    ]
+  },
+  "hub": {
+    "pivot": [
+      44.0,
+      44.0
+    ],
+    "at": [
+      173.8,
+      -602.0
+    ],
+    "scale": 1
+  },
+  "launcher": {
+    "pivot": [
+      164,
+      63
+    ],
+    "mount": [
+      173.8,
+      -602.0
+    ],
+    "aimBase": 30.163406424036513,
+    "axisDeg": 0.64,
+    "muzzle": [
+      180,
+      -2
+    ],
+    "visualMin": 0,
+    "visualMax": 50,
+    "aimMin": 15,
+    "aimMax": 80,
+    "reach": 183.4
+  },
+  "seed": null,
+  "legs": [
+    {
+      "img": "wheel_back",
+      "pivot": [
+        139.0,
+        138.5
+      ],
+      "at": [
+        -221.6,
+        -148.2
+      ],
+      "roll": 148.2,
+      "front": true
+    },
+    {
+      "img": "wheel_front",
+      "pivot": [
+        219.5,
+        222.5
+      ],
+      "at": [
+        380.7,
+        -238.1
+      ],
+      "roll": 238.1,
+      "front": true
+    }
+  ],
+  "farLegs": null,
+  "rider": {
+    "seat": [
+      -40.8,
+      -534.2
+    ],
+    "height": 537.5,
+    "front": {
+      "pivot": [
+        244.0,
+        46.0
+      ],
+      "at": [
+        50.6,
+        -534.8
+      ]
+    },
+    "clipY": -525.6
+  },
+  "blink": null,
+  "extras": [
+    {
+      "img": "key",
+      "pivot": [
+        29.0,
+        46.0
+      ],
+      "at": [
+        -275.0,
+        -374.6
+      ],
+      "scale": 1,
+      "layer": "back",
+      "anim": "wind"
+    }
+  ],
+  "drawOrder": [
+    "farLegs",
+    "legs",
+    "launcher",
+    "body",
+    "seedGlow",
+    "rider (waist-up)",
+    "riderFront",
+    "hub"
+  ],
+  "locomotion": "wheels"
+}
