@@ -1,0 +1,98 @@
+{
+  "_doc": "Map format v0 (docs/TERRAIN.md \u00a77). #293 MUSHROOM HOLLOW, the second year-round PvP map: a BOWL (one drivable valley rim to rim), two giant mushroom caps as umbrellas over the floor (the only islands), a thin sinkhole crust in the middle, a fairy-ring dip on the east terrace. Astra brief 29; assembled by art-tests/map-mushroom/assemble.py from layout.json.",
+  "id": "mushroom",
+  "name": "Mushroom Hollow",
+  "world": [
+    3840,
+    1800
+  ],
+  "background": {
+    "img": "background.png",
+    "parallax": 0.5,
+    "haze": 0.12,
+    "blur": 1.0,
+    "hazeColor": [
+      245,
+      232,
+      200
+    ]
+  },
+  "lands": [
+    {
+      "img": "land-floor.png",
+      "x": 1225,
+      "y": 1236,
+      "scale": 0.722,
+      "flip": false
+    },
+    {
+      "img": "land-westrim.png",
+      "x": 40,
+      "y": 714,
+      "scale": 0.9137,
+      "flip": false
+    },
+    {
+      "img": "land-eastrim.png",
+      "x": 2650,
+      "y": 782,
+      "scale": 0.8111,
+      "flip": false
+    },
+    {
+      "img": "land-tallshroom.png",
+      "x": 1365,
+      "y": 691,
+      "scale": 0.4426,
+      "flip": false
+    },
+    {
+      "img": "land-shortshroom.png",
+      "x": 2240,
+      "y": 884,
+      "scale": 0.3611,
+      "flip": false
+    }
+  ],
+  "outline": {
+    "color": "#2b1a0e",
+    "width": 5
+  },
+  "spawns": [
+    [
+      200,
+      300
+    ],
+    [
+      3660,
+      300
+    ]
+  ],
+  "wind": [
+    0,
+    30
+  ],
+  "weather": "none",
+  "music": {
+    "src": "../../audio/music/kekbound-battle-theme-1.mp3",
+    "loopEnd": 145.0,
+    "xfade": 2.0,
+    "volume": 0.5
+  },
+  "noSpawn": [
+    [
+      1760,
+      2080
+    ]
+  ],
+  "spawnPoints": [
+    200,
+    700,
+    1300,
+    1600,
+    2420,
+    2720,
+    3200,
+    3660
+  ]
+}
