@@ -1,0 +1,105 @@
+{
+  "_doc": "Map format v0 (docs/TERRAIN.md \u00a77). #291 WINDMILL MEADOW, the first year-round PvP map: a high bluff with an overhang (the Porch), a windmill whose tower walls off the middle and whose sails are ramps, a two-storey east (islands over a thin pasture). Astra brief 28; assembled by art-tests/map-windmill/assemble.py from layout.json.",
+  "id": "windmill",
+  "name": "Windmill Meadow",
+  "world": [
+    3840,
+    1800
+  ],
+  "background": {
+    "img": "background.png",
+    "parallax": 0.5,
+    "haze": 0.1,
+    "blur": 0.8,
+    "hazeColor": [
+      225,
+      236,
+      250
+    ]
+  },
+  "lands": [
+    {
+      "img": "land-pasture.png",
+      "x": 2690,
+      "y": 1066,
+      "scale": 0.6543,
+      "flip": false
+    },
+    {
+      "img": "land-bluff.png",
+      "x": 40,
+      "y": 745,
+      "scale": 0.769,
+      "flip": false
+    },
+    {
+      "img": "land-millhill.png",
+      "x": 1285,
+      "y": 935,
+      "scale": 0.8703,
+      "flip": false
+    },
+    {
+      "img": "land-windmill.png",
+      "x": 1618,
+      "y": 321,
+      "scale": 0.5372,
+      "flip": false
+    },
+    {
+      "img": "land-bale.png",
+      "x": 2850,
+      "y": 886,
+      "scale": 0.2944,
+      "flip": false
+    },
+    {
+      "img": "land-cottage.png",
+      "x": 3290,
+      "y": 562,
+      "scale": 0.3828,
+      "flip": false
+    }
+  ],
+  "outline": {
+    "color": "#2b1a0e",
+    "width": 5
+  },
+  "spawns": [
+    [
+      200,
+      300
+    ],
+    [
+      3540,
+      300
+    ]
+  ],
+  "wind": [
+    0,
+    30
+  ],
+  "weather": "none",
+  "music": {
+    "src": "../../audio/music/kekbound-battle-theme-1.mp3",
+    "loopEnd": 145.0,
+    "xfade": 2.0,
+    "volume": 0.5
+  },
+  "noSpawn": [
+    [
+      1600,
+      2300
+    ]
+  ],
+  "spawnPoints": [
+    200,
+    560,
+    1150,
+    1530,
+    2380,
+    2700,
+    3010,
+    3540
+  ]
+}
