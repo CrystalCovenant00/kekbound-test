@@ -1,0 +1,136 @@
+{
+  "_doc": "Map format v0 (docs/TERRAIN.md \u00a77). #298 LILYPAD MARSH, the third year-round PvP map, built to the user's rules (#297): THREE TIERS (top: the Heron's Nest, the Frog Idol, Lantern Isle; middle: Lily Isle, Turtle Isle; bottom: the Reed Bank, the Old Roots, the Lotus Shore standing in the pond), thick land, falls land on lower land, lips at the map edges. The pond (`water`) is drawn over the bottom of the world (looks only). Astra brief 30; assembled by art-tests/map-marsh/assemble.py.",
+  "id": "marsh",
+  "name": "Lilypad Marsh",
+  "world": [
+    3840,
+    1800
+  ],
+  "background": {
+    "img": "background.png",
+    "parallax": 0.5,
+    "haze": 0.12,
+    "blur": 1.0,
+    "hazeColor": [
+      242,
+      230,
+      222
+    ]
+  },
+  "lands": [
+    {
+      "img": "land-westbank.png",
+      "x": 40,
+      "y": 1172,
+      "scale": 0.7328,
+      "flip": false
+    },
+    {
+      "img": "land-roots.png",
+      "x": 1440,
+      "y": 1287,
+      "scale": 0.6607,
+      "flip": false
+    },
+    {
+      "img": "land-eastbank.png",
+      "x": 2640,
+      "y": 1130,
+      "scale": 0.7945,
+      "flip": false
+    },
+    {
+      "img": "land-lilyisle.png",
+      "x": 760,
+      "y": 830,
+      "scale": 0.4611,
+      "flip": false
+    },
+    {
+      "img": "land-turtleisle.png",
+      "x": 2180,
+      "y": 808,
+      "scale": 0.4611,
+      "flip": false
+    },
+    {
+      "img": "land-frogidol.png",
+      "x": 1560,
+      "y": 400,
+      "scale": 0.4762,
+      "flip": false
+    },
+    {
+      "img": "land-heronnest.png",
+      "x": 140,
+      "y": 600,
+      "scale": 0.2979,
+      "flip": false
+    },
+    {
+      "img": "land-lanternisle.png",
+      "x": 3260,
+      "y": 600,
+      "scale": 0.325,
+      "flip": false
+    }
+  ],
+  "outline": {
+    "color": "#2b1a0e",
+    "width": 5
+  },
+  "spawns": [
+    [
+      300,
+      300
+    ],
+    [
+      3540,
+      300
+    ]
+  ],
+  "wind": [
+    0,
+    30
+  ],
+  "weather": "none",
+  "music": {
+    "src": "../../audio/music/kekbound-battle-theme-1.mp3",
+    "loopEnd": 145.0,
+    "xfade": 2.0,
+    "volume": 0.5
+  },
+  "water": {
+    "y": 1645,
+    "color": [
+      104,
+      178,
+      168
+    ],
+    "deep": [
+      34,
+      92,
+      96
+    ]
+  },
+  "noSpawn": [
+    [
+      1200,
+      1440
+    ],
+    [
+      2400,
+      2640
+    ]
+  ],
+  "spawnPoints": [
+    300,
+    680,
+    1120,
+    1920,
+    2380,
+    2720,
+    3160,
+    3540
+  ]
+}
