@@ -1,0 +1,157 @@
+{
+  "_doc": "Map format v0 (docs/TERRAIN.md \u00a77). #300 SKYREACH ISLES, the fourth year-round PvP map (layout #299 v2): NOT mirrored (random spawns); west = Lighthouse Point with the Airship Wreck as a ramp up to the middle and the Wellspring (an upside-down mountain) above; centre = the Skyreach wind shrine (highest, tipped by the chain that moors it), the Moonhook, the Anchorstone in the clouds; east = the Observatory pillar over the Giant's Hand over the Sky Docks. The sea of clouds (`water`, style clouds) and the decor (waterfalls, the chain) are looks only. Astra brief 31; assembled by art-tests/map-skyreach/assemble.py.",
+  "id": "skyreach",
+  "name": "Skyreach Isles",
+  "world": [
+    3840,
+    1800
+  ],
+  "background": {
+    "img": "background.png",
+    "parallax": 0.5,
+    "haze": 0.12,
+    "blur": 1.0,
+    "hazeColor": [
+      226,
+      238,
+      252
+    ]
+  },
+  "lands": [
+    {
+      "img": "land-lighthouse.png",
+      "x": 30,
+      "y": 1017,
+      "scale": 0.7232,
+      "flip": false
+    },
+    {
+      "img": "land-anchor.png",
+      "x": 1410,
+      "y": 1386,
+      "scale": 0.5695,
+      "flip": false
+    },
+    {
+      "img": "land-docks.png",
+      "x": 2430,
+      "y": 1163,
+      "scale": 0.8529,
+      "flip": false
+    },
+    {
+      "img": "land-wreck.png",
+      "x": 990,
+      "y": 868,
+      "scale": 0.6873,
+      "flip": false
+    },
+    {
+      "img": "land-wellspring.png",
+      "x": 392,
+      "y": 403,
+      "scale": 0.7149,
+      "flip": false
+    },
+    {
+      "img": "land-moonhook.png",
+      "x": 1408,
+      "y": 422,
+      "scale": 0.272,
+      "flip": false
+    },
+    {
+      "img": "land-shrine.png",
+      "x": 1868,
+      "y": 270,
+      "scale": 0.2944,
+      "flip": false
+    },
+    {
+      "img": "land-hand.png",
+      "x": 2140,
+      "y": 751,
+      "scale": 0.5,
+      "flip": false
+    },
+    {
+      "img": "land-observatory.png",
+      "x": 3010,
+      "y": 371,
+      "scale": 0.5307,
+      "flip": false
+    }
+  ],
+  "outline": {
+    "color": "#2b1a0e",
+    "width": 5
+  },
+  "spawns": [
+    [
+      260,
+      300
+    ],
+    [
+      3520,
+      300
+    ]
+  ],
+  "wind": [
+    0,
+    30
+  ],
+  "weather": "none",
+  "music": {
+    "src": "../../audio/music/kekbound-battle-theme-1.mp3",
+    "loopEnd": 145.0,
+    "xfade": 2.0,
+    "volume": 0.5
+  },
+  "water": {
+    "y": 1640,
+    "style": "clouds"
+  },
+  "decor": [
+    {
+      "kind": "waterfall",
+      "x": 1301,
+      "y0": 442,
+      "y1": 1700,
+      "w": 58
+    },
+    {
+      "kind": "waterfall",
+      "x": 2317,
+      "y0": 407,
+      "y1": 1700,
+      "w": 40
+    },
+    {
+      "kind": "chain",
+      "x0": 2086,
+      "y0": 422,
+      "x1": 2104,
+      "y1": 1413
+    }
+  ],
+  "noSpawn": [
+    [
+      1240,
+      1420
+    ],
+    [
+      2240,
+      2440
+    ]
+  ],
+  "spawnPoints": [
+    260,
+    760,
+    1555,
+    1825,
+    2105,
+    2560,
+    3210,
+    3520
+  ]
+}
