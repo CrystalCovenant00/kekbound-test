@@ -1,5 +1,5 @@
 {
-  "_doc": "Map format v0 (docs/TERRAIN.md \u00a77). #300 SKYREACH ISLES, the fourth year-round PvP map (layout #299 v2): NOT mirrored (random spawns); west = Lighthouse Point with the Airship Wreck as a ramp up to the middle and the Wellspring (an upside-down mountain) above; centre = the Skyreach wind shrine (highest, tipped by the chain that moors it), the Moonhook, the Anchorstone in the clouds; east = the Observatory pillar over the Giant's Hand over the Sky Docks. The sea of clouds (`water`, style clouds) and the decor (waterfalls, the chain) are looks only. Astra brief 31; assembled by art-tests/map-skyreach/assemble.py.",
+  "_doc": "Map format v0 (docs/TERRAIN.md \u00a77). #300 SKYREACH ISLES, the fourth year-round PvP map (layout #299 v2): NOT mirrored (random spawns); west = Lighthouse Point with the Airship Wreck as a ramp up to the middle and the Wellspring (an upside-down mountain) above; centre = the Skyreach wind shrine (highest, tipped by the chain that moors it), the Moonhook, the Anchorstone in the clouds; east = the Observatory pillar over the Giant's Hand over the Sky Docks. The sea of clouds (`water`, style clouds, drawn behind the land) is looks only. Astra brief 31; assembled by art-tests/map-skyreach/assemble.py.",
   "id": "skyreach",
   "name": "Skyreach Isles",
   "world": [
@@ -111,29 +111,6 @@
     "y": 1640,
     "style": "clouds"
   },
-  "decor": [
-    {
-      "kind": "waterfall",
-      "x": 1301,
-      "y0": 442,
-      "y1": 1700,
-      "w": 58
-    },
-    {
-      "kind": "waterfall",
-      "x": 2317,
-      "y0": 407,
-      "y1": 1700,
-      "w": 40
-    },
-    {
-      "kind": "chain",
-      "x0": 2086,
-      "y0": 422,
-      "x1": 2104,
-      "y1": 1413
-    }
-  ],
   "noSpawn": [
     [
       1240,
