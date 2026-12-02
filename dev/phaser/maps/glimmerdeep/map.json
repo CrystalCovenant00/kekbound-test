@@ -1,0 +1,540 @@
+{
+  "_doc": "Map format v0 (docs/TERRAIN.md \u00a77). #304 GLIMMERDEEP, the fifth year-round PvP map, the user's subterranean cavern (layout #303): NOT mirrored (random spawns); no real roof (the roof is painted in the background); west = the Old Mine cliff (the Lookout on top) with the Rail Shelf jutting out over the sheltered Mine Landing; centre = the Floatstone over the Deep Anvil (standing in the lake), the Ammonite; east = the Broken Bridge over the Geode (a foxhole), the Crystal Shore and the Stone Falls (a drivable stair of rimstone pools up to the Dome). The glowing lake (`water`, drawn behind the land) is looks only. Astra brief 32; assembled by art-tests/map-glimmerdeep/assemble.py.",
+  "id": "glimmerdeep",
+  "name": "Glimmerdeep",
+  "world": [
+    3840,
+    1800
+  ],
+  "background": {
+    "img": "background.png",
+    "parallax": 0.5,
+    "haze": 0.1,
+    "blur": 1.0,
+    "hazeColor": [
+      70,
+      76,
+      150
+    ]
+  },
+  "lands": [
+    {
+      "img": "land-oldmine.png",
+      "x": 0,
+      "y": 242,
+      "scale": 0.8942,
+      "flip": false
+    },
+    {
+      "img": "land-landing.png",
+      "x": 0,
+      "y": 1227,
+      "scale": 0.84,
+      "flip": false
+    },
+    {
+      "img": "land-anvil.png",
+      "x": 1414,
+      "y": 1330,
+      "scale": 0.6227,
+      "flip": false
+    },
+    {
+      "img": "land-stonefalls.png",
+      "x": 2622,
+      "y": 394,
+      "scale": 1.1195,
+      "flip": false
+    },
+    {
+      "img": "land-floatstone.png",
+      "x": 1250,
+      "y": 418,
+      "scale": 0.3445,
+      "flip": false
+    },
+    {
+      "img": "land-ammonite.png",
+      "x": 1944,
+      "y": 760,
+      "scale": 0.3361,
+      "flip": false
+    },
+    {
+      "img": "land-bridge.png",
+      "x": 2220,
+      "y": 386,
+      "scale": 0.3283,
+      "flip": false
+    },
+    {
+      "img": "land-geode.png",
+      "x": 2454,
+      "y": 838,
+      "scale": 0.3546,
+      "flip": false
+    }
+  ],
+  "outline": {
+    "color": "#1e1530",
+    "width": 5
+  },
+  "spawns": [
+    [
+      170,
+      300
+    ],
+    [
+      3580,
+      300
+    ]
+  ],
+  "wind": [
+    0,
+    30
+  ],
+  "weather": "none",
+  "music": {
+    "src": "../../audio/music/kekbound-battle-theme-1.mp3",
+    "loopEnd": 145.0,
+    "xfade": 2.0,
+    "volume": 0.5
+  },
+  "water": {
+    "y": 1660,
+    "color": [
+      92,
+      214,
+      220
+    ],
+    "deep": [
+      28,
+      58,
+      112
+    ]
+  },
+  "noSpawn": [
+    [
+      1300,
+      1560
+    ],
+    [
+      2450,
+      2630
+    ]
+  ],
+  "spawnPoints": [
+    250,
+    820,
+    1450,
+    1800,
+    2120,
+    2520,
+    2880,
+    3580
+  ],
+  "light": {
+    "_doc": "#304 a crystal cavern: a soft violet-blue grade, glowing crystals, lanterns, forge runes and pools, a deep violet vignette",
+    "grade": [
+      205,
+      200,
+      255
+    ],
+    "strength": 0.25,
+    "bg": 0.1,
+    "botTint": 0.25,
+    "vignette": 0.35,
+    "vignetteColor": [
+      14,
+      8,
+      40
+    ],
+    "glows": [
+      {
+        "x": 346,
+        "y": 1070,
+        "r": 140,
+        "color": [
+          255,
+          178,
+          80
+        ],
+        "flicker": 0.18
+      },
+      {
+        "x": 90,
+        "y": 404,
+        "r": 105,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 269,
+        "y": 684,
+        "r": 105,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 924,
+        "y": 628,
+        "r": 105,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 394,
+        "y": 845,
+        "r": 105,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 766,
+        "y": 837,
+        "r": 95,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 46,
+        "y": 1165,
+        "r": 95,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 191,
+        "y": 1461,
+        "r": 140,
+        "color": [
+          255,
+          178,
+          80
+        ],
+        "flicker": 0.18
+      },
+      {
+        "x": 909,
+        "y": 1413,
+        "r": 100,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 307,
+        "y": 1445,
+        "r": 100,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 131,
+        "y": 1662,
+        "r": 100,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 1190,
+        "y": 1494,
+        "r": 100,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 1440,
+        "y": 662,
+        "r": 170,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.06
+      },
+      {
+        "x": 1379,
+        "y": 635,
+        "r": 110,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.06
+      },
+      {
+        "x": 1503,
+        "y": 635,
+        "r": 110,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.06
+      },
+      {
+        "x": 1456,
+        "y": 433,
+        "r": 90,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.08
+      },
+      {
+        "x": 1997,
+        "y": 1488,
+        "r": 125,
+        "color": [
+          255,
+          178,
+          80
+        ],
+        "flicker": 0.12
+      },
+      {
+        "x": 1869,
+        "y": 1475,
+        "r": 125,
+        "color": [
+          255,
+          178,
+          80
+        ],
+        "flicker": 0.12
+      },
+      {
+        "x": 2149,
+        "y": 1475,
+        "r": 125,
+        "color": [
+          255,
+          178,
+          80
+        ],
+        "flicker": 0.12
+      },
+      {
+        "x": 1997,
+        "y": 1698,
+        "r": 125,
+        "color": [
+          255,
+          178,
+          80
+        ],
+        "flicker": 0.12
+      },
+      {
+        "x": 2335,
+        "y": 1711,
+        "r": 90,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 1595,
+        "y": 1686,
+        "r": 90,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 2513,
+        "y": 483,
+        "r": 120,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.1
+      },
+      {
+        "x": 2686,
+        "y": 487,
+        "r": 100,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.06
+      },
+      {
+        "x": 2238,
+        "y": 450,
+        "r": 100,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.06
+      },
+      {
+        "x": 2790,
+        "y": 450,
+        "r": 100,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.06
+      },
+      {
+        "x": 2565,
+        "y": 892,
+        "r": 130,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 2724,
+        "y": 913,
+        "r": 130,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 2885,
+        "y": 895,
+        "r": 130,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 2882,
+        "y": 1175,
+        "r": 110,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 3222,
+        "y": 915,
+        "r": 110,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 3596,
+        "y": 535,
+        "r": 110,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 3649,
+        "y": 1090,
+        "r": 100,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 2785,
+        "y": 1409,
+        "r": 100,
+        "color": [
+          110,
+          235,
+          240
+        ],
+        "flicker": 0.05
+      },
+      {
+        "x": 3713,
+        "y": 801,
+        "r": 95,
+        "color": [
+          190,
+          110,
+          255
+        ],
+        "flicker": 0.05
+      }
+    ]
+  }
+}
