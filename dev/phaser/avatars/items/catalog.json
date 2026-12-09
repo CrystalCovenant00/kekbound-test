@@ -1,12 +1,932 @@
 {
-  "_doc": "Equipment catalog (docs/AVATARS.md). gender: any | male | female (decision #45; most items are 'any'). img is relative to this folder. Every layer is on the shared 1254x1254 base canvas.",
-  "items": {
-    "head": {
-      "h1": { "label": "Short hair", "img": "head/h1-short-hair.png", "gender": "any", "source": "art-tests/equipment/h1-short-hair.png (edit of A1)" },
-      "h2": { "label": "Long hair",  "img": "head/h2-long-hair.png",  "gender": "any", "source": "art-tests/equipment/h2-long-hair.png (edit of A2)" }
-    },
-    "body": {
-      "o1": { "label": "Adventurer tunic", "img": "body/o1-adventurer-tunic.png", "gender": "any", "source": "art-tests/equipment/o1-adventurer-tunic.png (edit of A1)" }
-    }
+ "_doc": "Equipment catalog (docs/AVATARS.md). gender = which base it was drawn for (male | female | any; anyone may wear anything, #314). img is relative to this folder. Every layer is on the shared 1254x1254 base canvas. Eyes/mouth (#316/#320) go on the blank human bases; eyes with an 'iris' mask take an eye colour. Face pieces have a kind (#317/#319): frame | cover | tint | mark. starter = free. #324 frame/cover/tint pieces have a front layer (lenses, patch, mask, cloth) drawn OVER the hair; img is the part behind it (arms, straps, ribbons, knots). #331 hair: \"dye\" = [lo, hi, e], the brightness range the hair colour maps (build_hair.py writes it; tools/asset-pipeline/hair_dye.py); \"keep\" = a mask of pixels that keep their own colour (Long hair's bow). hair_colors: id, label, free, stops = shadow, mid, highlight.",
+ "items": {
+  "head": {
+   "h1": {
+    "label": "Short hair",
+    "img": "head/h1-short-hair.png",
+    "gender": "male",
+    "source": "art-tests/equipment/h1-short-hair.png (edit of A1)",
+    "starter": true,
+    "dye": [
+     41.55,
+     157.82,
+     1.043
+    ]
+   },
+   "h2": {
+    "label": "Long hair",
+    "img": "head/h2-long-hair.png",
+    "gender": "female",
+    "source": "art-tests/equipment/h2-long-hair.png (edit of A2)",
+    "starter": true,
+    "dye": [
+     107.46,
+     232.1,
+     2.113
+    ],
+    "keep": "head/h2-long-hair-keep.png"
+   },
+   "h3": {
+    "label": "High ponytail",
+    "img": "head/h3-high-ponytail.png",
+    "gender": "female",
+    "starter": true,
+    "source": "art-tests/wardrobe/h3b-high-ponytail.png (brief 39 H3b, #333)",
+    "dye": [
+     9.32,
+     138.26,
+     0.95
+    ]
+   },
+   "h4": {
+    "label": "Curly puff",
+    "img": "head/h4-curly-puff.png",
+    "gender": "male",
+    "starter": true,
+    "source": "art-tests/wardrobe/h4-curly-puff.png",
+    "dye": [
+     47.93,
+     159.42,
+     0.95
+    ]
+   },
+   "h5": {
+    "label": "Side part",
+    "img": "head/h5-side-part.png",
+    "gender": "male",
+    "starter": true,
+    "source": "art-tests/wardrobe/h5-side-part.png",
+    "dye": [
+     102.12,
+     213.55,
+     1.315
+    ]
+   },
+   "h6": {
+    "label": "Bob",
+    "img": "head/h6-bob.png",
+    "gender": "female",
+    "starter": true,
+    "source": "art-tests/wardrobe/h6-bob.png",
+    "dye": [
+     20.06,
+     118.24,
+     0.95
+    ]
+   },
+   "h7": {
+    "label": "Buzz cut",
+    "img": "head/h7-buzz-cut.png",
+    "gender": "male",
+    "starter": true,
+    "source": "art-tests/wardrobe/h7-buzz-cut.png",
+    "dye": [
+     35.37,
+     107.13,
+     0.95
+    ]
+   },
+   "h8": {
+    "label": "Soft spikes",
+    "img": "head/h8-soft-spikes.png",
+    "gender": "male",
+    "starter": true,
+    "source": "art-tests/wardrobe/h8b-soft-spikes.png (brief 39 H8b, #333)",
+    "dye": [
+     35.39,
+     170.49,
+     0.95
+    ]
+   },
+   "h9": {
+    "label": "Swept back",
+    "img": "head/h9-swept-back.png",
+    "gender": "male",
+    "starter": true,
+    "source": "art-tests/wardrobe/h9-swept-back.png",
+    "dye": [
+     74.82,
+     199.64,
+     1.278
+    ]
+   },
+   "h10": {
+    "label": "Twin braids",
+    "img": "head/h10-twin-braids.png",
+    "gender": "female",
+    "starter": true,
+    "source": "art-tests/wardrobe/h10-twin-braids.png",
+    "dye": [
+     33.82,
+     139.66,
+     1.084
+    ],
+    "keep": "head/h10-twin-braids-keep.png"
+   },
+   "h11": {
+    "label": "Top bun",
+    "img": "head/h11-top-bun.png",
+    "gender": "female",
+    "starter": true,
+    "source": "art-tests/wardrobe/h11-top-bun.png",
+    "dye": [
+     24.64,
+     138.01,
+     0.95
+    ]
+   },
+   "h12": {
+    "label": "Pixie cut",
+    "img": "head/h12-pixie-cut.png",
+    "gender": "female",
+    "starter": true,
+    "source": "art-tests/wardrobe/h12-pixie-cut.png",
+    "dye": [
+     130.91,
+     243.6,
+     2.623
+    ]
+   },
+   "ah1": {
+    "label": "Rebel spikes",
+    "img": "head/ah1-rebel-spikes.png",
+    "gender": "male",
+    "starter": false,
+    "source": "art-tests/wardrobe/ah1-rebel-spikes.png (brief 37)",
+    "dye": [
+     29.93,
+     164.69,
+     0.95
+    ]
+   },
+   "ah2": {
+    "label": "Wolf cut",
+    "img": "head/ah2-wolf-cut.png",
+    "gender": "male",
+    "starter": false,
+    "source": "art-tests/wardrobe/ah2-wolf-cut.png (brief 37)",
+    "dye": [
+     32.02,
+     196.27,
+     0.95
+    ]
+   },
+   "ah3": {
+    "label": "Samurai ponytail",
+    "img": "head/ah3-samurai-ponytail.png",
+    "gender": "male",
+    "starter": false,
+    "source": "art-tests/wardrobe/ah3-samurai-ponytail.png (brief 37)",
+    "dye": [
+     31.89,
+     159.86,
+     0.95
+    ]
+   },
+   "ah4": {
+    "label": "Undercut swoop",
+    "img": "head/ah4-undercut-swoop.png",
+    "gender": "male",
+    "starter": false,
+    "source": "art-tests/wardrobe/ah4-undercut-swoop.png (brief 37)",
+    "dye": [
+     30.6,
+     174.89,
+     0.95
+    ]
+   },
+   "ah5": {
+    "label": "Shadow fringe",
+    "img": "head/ah5-shadow-fringe.png",
+    "gender": "male",
+    "starter": false,
+    "source": "art-tests/wardrobe/ah5-shadow-fringe.png (brief 37)",
+    "dye": [
+     31.61,
+     191.34,
+     0.95
+    ]
+   },
+   "ah6": {
+    "label": "Messy hero",
+    "img": "head/ah6-messy-hero.png",
+    "gender": "male",
+    "starter": false,
+    "source": "art-tests/wardrobe/ah6-messy-hero.png (brief 37)",
+    "dye": [
+     30.25,
+     190.0,
+     0.95
+    ]
+   },
+   "ah7": {
+    "label": "Twin tails",
+    "img": "head/ah7-twin-tails.png",
+    "gender": "female",
+    "starter": false,
+    "source": "art-tests/wardrobe/ah7-twin-tails.png (brief 37)",
+    "dye": [
+     37.3,
+     196.36,
+     0.95
+    ]
+   },
+   "ah8": {
+    "label": "Hime cut",
+    "img": "head/ah8-hime-cut.png",
+    "gender": "female",
+    "starter": false,
+    "source": "art-tests/wardrobe/ah8b-hime-cut.png (brief 38 AH8b, #330)",
+    "dye": [
+     29.78,
+     194.81,
+     0.95
+    ]
+   },
+   "ah9": {
+    "label": "Glam waves",
+    "img": "head/ah9-glam-waves.png",
+    "gender": "female",
+    "starter": false,
+    "source": "art-tests/wardrobe/ah9-glam-waves.png (brief 37)",
+    "dye": [
+     27.8,
+     178.19,
+     0.95
+    ]
+   },
+   "ah10": {
+    "label": "Side ponytail",
+    "img": "head/ah10-side-ponytail.png",
+    "gender": "female",
+    "starter": false,
+    "source": "art-tests/wardrobe/ah10-side-ponytail.png (brief 37)",
+    "dye": [
+     38.97,
+     187.87,
+     0.95
+    ]
+   },
+   "ah11": {
+    "label": "Edgy bob",
+    "img": "head/ah11-edgy-bob.png",
+    "gender": "female",
+    "starter": false,
+    "source": "art-tests/wardrobe/ah11-edgy-bob.png (brief 37)",
+    "dye": [
+     25.92,
+     203.86,
+     0.95
+    ]
+   },
+   "ah12": {
+    "label": "Space buns",
+    "img": "head/ah12-space-buns.png",
+    "gender": "female",
+    "starter": false,
+    "source": "art-tests/wardrobe/ah12-space-buns.png (brief 37)",
+    "dye": [
+     31.29,
+     185.99,
+     0.95
+    ],
+    "keep": "head/ah12-space-buns-keep.png"
+   }
+  },
+  "body": {
+   "o1": {
+    "label": "Adventurer tunic",
+    "img": "body/o1-adventurer-tunic.png",
+    "gender": "any",
+    "source": "art-tests/equipment/o1-adventurer-tunic.png (edit of A1)",
+    "starter": true
+   },
+   "o2": {
+    "label": "Hoodie",
+    "img": "body/o2-hoodie.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/wardrobe/o2-hoodie.png"
+   },
+   "o3": {
+    "label": "Knit sweater",
+    "img": "body/o3-knit-sweater.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/wardrobe/o3-knit-sweater.png"
+   },
+   "o4": {
+    "label": "Linen shirt",
+    "img": "body/o4-linen-shirt.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/wardrobe/o4-linen-shirt.png"
+   },
+   "o5": {
+    "label": "Padded vest",
+    "img": "body/o5-padded-vest.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/wardrobe/o5-padded-vest.png"
+   },
+   "o6": {
+    "label": "Bib overalls",
+    "img": "body/o6-bib-overalls.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/wardrobe/o6-bib-overalls.png"
+   }
+  },
+  "eyes": {
+   "e-m1": {
+    "label": "Bright",
+    "img": "eyes/e-m1.png",
+    "gender": "male",
+    "starter": true,
+    "source": "art-tests/faces/layers/eyes-today-m.png",
+    "iris": "eyes/e-m1-iris.png"
+   },
+   "e-m2": {
+    "label": "Sharp",
+    "img": "eyes/e-m2.png",
+    "gender": "male",
+    "starter": true,
+    "source": "art-tests/faces/layers/eyes-fx1-sharp.png",
+    "iris": "eyes/e-m2-iris.png"
+   },
+   "e-m3": {
+    "label": "Happy",
+    "img": "eyes/e-m3.png",
+    "gender": "male",
+    "starter": true,
+    "source": "art-tests/faces/layers/eyes-fx3-happy.png"
+   },
+   "e-m4": {
+    "label": "Sleepy",
+    "img": "eyes/e-m4.png",
+    "gender": "male",
+    "starter": true,
+    "source": "art-tests/faces/layers/eyes-em4-sleepy.png",
+    "iris": "eyes/e-m4-iris.png"
+   },
+   "e-m5": {
+    "label": "Wide",
+    "img": "eyes/e-m5.png",
+    "gender": "male",
+    "starter": true,
+    "source": "art-tests/faces/layers/eyes-em5-wide.png",
+    "iris": "eyes/e-m5-iris.png"
+   },
+   "e-m6": {
+    "label": "Puppy",
+    "img": "eyes/e-m6.png",
+    "gender": "male",
+    "starter": true,
+    "source": "art-tests/faces/layers/eyes-em6-puppy.png",
+    "iris": "eyes/e-m6-iris.png"
+   },
+   "e-f1": {
+    "label": "Bright",
+    "img": "eyes/e-f1.png",
+    "gender": "female",
+    "starter": true,
+    "source": "art-tests/faces/layers/eyes-today-f.png",
+    "iris": "eyes/e-f1-iris.png"
+   },
+   "e-f2": {
+    "label": "Cat",
+    "img": "eyes/e-f2.png",
+    "gender": "female",
+    "starter": true,
+    "source": "art-tests/faces/layers/eyes-ef3-cat.png",
+    "iris": "eyes/e-f2-iris.png"
+   },
+   "e-f3": {
+    "label": "Happy",
+    "img": "eyes/e-f3.png",
+    "gender": "female",
+    "starter": true,
+    "source": "art-tests/faces/layers/eyes-ef4-happy.png"
+   },
+   "e-f4": {
+    "label": "Half-lidded",
+    "img": "eyes/e-f4.png",
+    "gender": "female",
+    "starter": true,
+    "source": "art-tests/faces/layers/eyes-fx2-halflid.png",
+    "iris": "eyes/e-f4-iris.png"
+   },
+   "e-f5": {
+    "label": "Sparkly",
+    "img": "eyes/e-f5.png",
+    "gender": "female",
+    "starter": true,
+    "source": "art-tests/faces/layers/eyes-ef5-bright.png",
+    "iris": "eyes/e-f5-iris.png"
+   },
+   "e-f6": {
+    "label": "Gentle",
+    "img": "eyes/e-f6.png",
+    "gender": "female",
+    "starter": true,
+    "source": "art-tests/faces/layers/eyes-ef6-gentle.png",
+    "iris": "eyes/e-f6-iris.png"
+   }
+  },
+  "mouth": {
+   "mo-smile": {
+    "label": "Smile",
+    "img": "mouth/mo-smile.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/faces/layers/mouth-today-m.png"
+   },
+   "mo-soft": {
+    "label": "Soft smile",
+    "img": "mouth/mo-soft.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/faces/layers/mouth-today-f.png"
+   },
+   "mo-smirk": {
+    "label": "Smirk",
+    "img": "mouth/mo-smirk.png",
+    "gender": "any",
+    "starter": true,
+    "source": "tools/asset-pipeline/draw_mouths.py (option E, #322)"
+   },
+   "mo-lopsided": {
+    "label": "Lopsided smirk",
+    "img": "mouth/mo-lopsided.png",
+    "gender": "any",
+    "starter": true,
+    "source": "tools/asset-pipeline/draw_mouths.py (option F, #322)"
+   },
+   "mo-smug": {
+    "label": "Smug",
+    "img": "mouth/mo-smug.png",
+    "gender": "any",
+    "starter": true,
+    "source": "tools/asset-pipeline/draw_mouths.py (option H, #322)"
+   },
+   "mo-closed": {
+    "label": "Closed smile",
+    "img": "mouth/mo-closed.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/faces/layers/mouth-fx2-smile.png"
+   },
+   "mo-grin": {
+    "label": "Big grin",
+    "img": "mouth/mo-grin.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/faces/layers/mouth-fx3-grin.png"
+   },
+   "mo-calm": {
+    "label": "Calm",
+    "img": "mouth/mo-calm.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/faces/layers/mouth-em4-calm.png"
+   },
+   "mo-oh": {
+    "label": "Oh!",
+    "img": "mouth/mo-oh.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/faces/layers/mouth-em5-oh.png"
+   },
+   "mo-cat": {
+    "label": "Cat smile",
+    "img": "mouth/mo-cat.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/faces/layers/mouth-em6-cat.png"
+   },
+   "mo-sly": {
+    "label": "Sly smirk",
+    "img": "mouth/mo-sly.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/faces/layers/mouth-ef3-smirk.png"
+   },
+   "mo-tongue": {
+    "label": "Cheeky",
+    "img": "mouth/mo-tongue.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/faces/layers/mouth-ef4-tongue.png"
+   },
+   "mo-open": {
+    "label": "Open smile",
+    "img": "mouth/mo-open.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/faces/layers/mouth-ef5-smile.png"
+   },
+   "mo-pout": {
+    "label": "Pout",
+    "img": "mouth/mo-pout.png",
+    "gender": "any",
+    "starter": true,
+    "source": "art-tests/faces/layers/mouth-ef6-pout.png"
+   }
+  },
+  "face": {
+   "f1": {
+    "label": "Round glasses",
+    "img": "face/f1-round-glasses.png",
+    "gender": "any",
+    "kind": "frame",
+    "starter": true,
+    "source": "art-tests/faces/layers/face-f1-round-glasses.png",
+    "front": "face/f1-round-glasses-front.png"
+   },
+   "f2": {
+    "label": "Cheek plaster",
+    "img": "face/f2-cheek-plaster.png",
+    "gender": "any",
+    "kind": "mark",
+    "starter": true,
+    "source": "art-tests/faces/layers/face-f2-cheek-plaster.png"
+   },
+   "f3": {
+    "label": "Square glasses",
+    "img": "face/f3-square-glasses.png",
+    "gender": "any",
+    "kind": "frame",
+    "starter": true,
+    "source": "art-tests/faces/layers/face-f3-square-glasses.png",
+    "front": "face/f3-square-glasses-front.png"
+   },
+   "f4": {
+    "label": "Freckles",
+    "img": "face/f4-freckles.png",
+    "gender": "any",
+    "kind": "mark",
+    "starter": true,
+    "source": "art-tests/faces/layers/face-f4-freckles.png"
+   },
+   "f5": {
+    "label": "Rosy cheeks",
+    "img": "face/f5-rosy-cheeks.png",
+    "gender": "any",
+    "kind": "mark",
+    "starter": true,
+    "source": "art-tests/faces/layers/face-f5-rosy-cheeks.png"
+   },
+   "f6": {
+    "label": "Eyebrow scar",
+    "img": "face/f6-eyebrow-scar.png",
+    "gender": "any",
+    "kind": "mark",
+    "starter": true,
+    "source": "art-tests/faces/layers/face-f6-eyebrow-scar.png"
+   },
+   "ep1": {
+    "label": "Eyepatch",
+    "img": "face/ep1-eyepatch.png",
+    "gender": "any",
+    "kind": "cover",
+    "starter": false,
+    "source": "art-tests/faces/layers/face-ep1-eyepatch.png",
+    "front": "face/ep1-eyepatch-front.png"
+   },
+   "ew1": {
+    "label": "Mirror aviators",
+    "img": "face/ew1-mirror-aviators.png",
+    "gender": "any",
+    "kind": "cover",
+    "starter": false,
+    "source": "art-tests/faces/ew1-mirror-aviators.png (EW1b re-roll)",
+    "front": "face/ew1-mirror-aviators-front.png"
+   },
+   "ew2": {
+    "label": "Rose-tinted shades",
+    "img": "face/ew2-tinted-round.png",
+    "gender": "any",
+    "kind": "tint",
+    "starter": false,
+    "source": "art-tests/faces/layers/face-ew2-tinted-round.png",
+    "front": "face/ew2-tinted-round-front.png"
+   },
+   "ew3": {
+    "label": "Rune lens",
+    "img": "face/ew3-rune-eyepiece.png",
+    "gender": "any",
+    "kind": "tint",
+    "starter": false,
+    "source": "art-tests/faces/layers/face-ew3-rune-eyepiece.png",
+    "front": "face/ew3-rune-eyepiece-front.png"
+   },
+   "ew4": {
+    "label": "Masquerade mask",
+    "img": "face/ew4-masquerade.png",
+    "gender": "any",
+    "kind": "frame",
+    "starter": false,
+    "source": "art-tests/faces/layers/face-ew4-masquerade.png",
+    "front": "face/ew4-masquerade-front.png"
+   },
+   "mc1": {
+    "label": "Bandana",
+    "img": "face/mc1-bandana.png",
+    "gender": "any",
+    "kind": "cover",
+    "starter": false,
+    "source": "art-tests/faces/layers/face-mc1-bandana.png",
+    "front": "face/mc1-bandana-front.png"
+   }
   }
+ },
+ "hair_colors": [
+  {
+   "id": "black",
+   "label": "Black",
+   "free": true,
+   "stops": [
+    [
+     14,
+     14,
+     22
+    ],
+    [
+     48,
+     48,
+     62
+    ],
+    [
+     125,
+     125,
+     145
+    ]
+   ]
+  },
+  {
+   "id": "dark-brown",
+   "label": "Dark brown",
+   "free": true,
+   "stops": [
+    [
+     28,
+     16,
+     10
+    ],
+    [
+     78,
+     48,
+     28
+    ],
+    [
+     165,
+     115,
+     75
+    ]
+   ]
+  },
+  {
+   "id": "chestnut",
+   "label": "Chestnut",
+   "free": true,
+   "stops": [
+    [
+     48,
+     20,
+     9
+    ],
+    [
+     135,
+     66,
+     30
+    ],
+    [
+     225,
+     155,
+     95
+    ]
+   ]
+  },
+  {
+   "id": "ginger",
+   "label": "Ginger",
+   "free": true,
+   "stops": [
+    [
+     85,
+     24,
+     8
+    ],
+    [
+     205,
+     92,
+     30
+    ],
+    [
+     255,
+     195,
+     120
+    ]
+   ]
+  },
+  {
+   "id": "blonde",
+   "label": "Blonde",
+   "free": true,
+   "stops": [
+    [
+     125,
+     82,
+     30
+    ],
+    [
+     225,
+     175,
+     85
+    ],
+    [
+     255,
+     243,
+     180
+    ]
+   ]
+  },
+  {
+   "id": "platinum",
+   "label": "Platinum",
+   "free": true,
+   "stops": [
+    [
+     145,
+     138,
+     130
+    ],
+    [
+     225,
+     220,
+     210
+    ],
+    [
+     255,
+     255,
+     250
+    ]
+   ]
+  },
+  {
+   "id": "silver",
+   "label": "Silver",
+   "free": true,
+   "stops": [
+    [
+     55,
+     58,
+     70
+    ],
+    [
+     150,
+     154,
+     166
+    ],
+    [
+     238,
+     240,
+     248
+    ]
+   ]
+  },
+  {
+   "id": "pink",
+   "label": "Pink",
+   "free": false,
+   "stops": [
+    [
+     110,
+     28,
+     70
+    ],
+    [
+     240,
+     110,
+     170
+    ],
+    [
+     255,
+     212,
+     236
+    ]
+   ]
+  },
+  {
+   "id": "blue",
+   "label": "Blue",
+   "free": false,
+   "stops": [
+    [
+     18,
+     28,
+     92
+    ],
+    [
+     60,
+     112,
+     225
+    ],
+    [
+     172,
+     218,
+     255
+    ]
+   ]
+  },
+  {
+   "id": "purple",
+   "label": "Purple",
+   "free": false,
+   "stops": [
+    [
+     50,
+     18,
+     82
+    ],
+    [
+     142,
+     70,
+     205
+    ],
+    [
+     228,
+     184,
+     255
+    ]
+   ]
+  },
+  {
+   "id": "red",
+   "label": "Red",
+   "free": false,
+   "stops": [
+    [
+     72,
+     8,
+     10
+    ],
+    [
+     195,
+     30,
+     36
+    ],
+    [
+     255,
+     145,
+     125
+    ]
+   ]
+  },
+  {
+   "id": "teal",
+   "label": "Teal",
+   "free": false,
+   "stops": [
+    [
+     6,
+     48,
+     56
+    ],
+    [
+     18,
+     150,
+     152
+    ],
+    [
+     160,
+     245,
+     235
+    ]
+   ]
+  },
+  {
+   "id": "green",
+   "label": "Green",
+   "free": false,
+   "stops": [
+    [
+     16,
+     52,
+     22
+    ],
+    [
+     56,
+     156,
+     70
+    ],
+    [
+     190,
+     245,
+     160
+    ]
+   ]
+  }
+ ]
 }
